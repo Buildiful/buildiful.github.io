@@ -311,5 +311,27 @@
       "brain builder",
       "Buildzle"
     ]
+  },
+  {
+    "day": 17,
+    "date": "2026-11-29",
+    "name": "Squaral",
+    "slug": "squaral",
+    "category": "Game",
+    "kind": "card",
+    "image": "assets/tools/017_squaral.png",
+    "desc": "Grow a spiral of squares by solving logic puzzles.",
+    "tags": [
+      "logic game",
+      "puzzle",
+      "logic gates",
+      "binary",
+      "digital logic",
+      "brain training",
+      "educational game",
+      "timed game",
+      "spiral",
+      "open source"
+    ]
   }
 ]
