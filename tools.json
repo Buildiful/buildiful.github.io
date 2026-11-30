@@ -333,5 +333,26 @@
       "spiral",
       "open source"
     ]
+  },
+  {
+    "day": 18,
+    "date": "2026-11-30",
+    "name": "Braille Book Builder",
+    "slug": "braille-book-builder",
+    "category": "Publish",
+    "kind": "gif",
+    "image": "assets/tools/018_braille-book-builder.png",
+    "desc": "Turn your manuscript into Braille book files.",
+    "tags": [
+      "braille",
+      "book builder",
+      "publishing",
+      "accessibility",
+      "assistive technology",
+      "braille translation",
+      "BRF",
+      "PEF",
+      "embossing"
+    ]
   }
 ]
