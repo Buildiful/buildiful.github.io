@@ -354,5 +354,25 @@
       "PEF",
       "embossing"
     ]
+  },
+  {
+    "day": 19,
+    "date": "2026-12-01",
+    "name": "Braille Learning",
+    "slug": "braille-learning",
+    "category": "Learn",
+    "kind": "font",
+    "image": "assets/tools/019_braille-learning.png",
+    "desc": "Learn Braille through interactive exercises.",
+    "tags": [
+      "braille",
+      "braille learning",
+      "accessibility",
+      "education",
+      "literacy",
+      "unified english braille",
+      "interactive learning",
+      "open source"
+    ]
   }
 ]
