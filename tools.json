@@ -374,5 +374,23 @@
       "interactive learning",
       "open source"
     ]
+  },
+  {
+    "day": 20,
+    "date": "2026-12-02",
+    "name": "ASL Learning",
+    "slug": "asl-learning",
+    "category": "Learn",
+    "kind": "music",
+    "image": "assets/tools/020_asl-learning.png",
+    "desc": "Learn and practice American Sign Language.",
+    "tags": [
+      "ASL",
+      "Sign Language",
+      "Fingerspelling",
+      "Alphabet",
+      "Accessibility",
+      "Learning"
+    ]
   }
 ]
