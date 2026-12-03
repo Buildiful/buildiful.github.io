@@ -392,5 +392,25 @@
       "Accessibility",
       "Learning"
     ]
+  },
+  {
+    "day": 21,
+    "date": "2026-12-03",
+    "name": "OCR Reader",
+    "slug": "ocr-reader",
+    "category": "Utility",
+    "kind": "book",
+    "image": "assets/tools/021_ocr-reader.png",
+    "desc": "Scan text from images and listen to it being read aloud.",
+    "tags": [
+      "OCR",
+      "text recognition",
+      "text-to-speech",
+      "read aloud",
+      "scanner",
+      "camera",
+      "accessibility",
+      "assistive technology"
+    ]
   }
 ]
