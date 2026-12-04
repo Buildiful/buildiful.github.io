@@ -412,5 +412,25 @@
       "accessibility",
       "assistive technology"
     ]
+  },
+  {
+    "day": 22,
+    "date": "2026-12-04",
+    "name": "Transcriber",
+    "slug": "transcriber",
+    "category": "Utility",
+    "kind": "card",
+    "image": "assets/tools/022_transcriber.png",
+    "desc": "Turn speech in audio and video files into text.",
+    "tags": [
+      "Transcription",
+      "Speech to Text",
+      "Audio",
+      "Video",
+      "Subtitles",
+      "Accessibility",
+      "Whisper",
+      "Local AI"
+    ]
   }
 ]
