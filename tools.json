@@ -432,5 +432,30 @@
       "Whisper",
       "Local AI"
     ]
+  },
+  {
+    "day": 23,
+    "date": "2026-12-05",
+    "name": "Builditty",
+    "slug": "builditty",
+    "category": "Game",
+    "kind": "gif",
+    "image": "assets/tools/023_builditty.png",
+    "desc": "Compose original songs on your own or with friends.",
+    "tags": [
+      "music",
+      "songwriting",
+      "composition",
+      "melody",
+      "lyrics",
+      "multiplayer",
+      "single-player",
+      "game",
+      "sheet music",
+      "music notation",
+      "MIDI",
+      "MusicXML",
+      "PDF"
+    ]
   }
 ]
