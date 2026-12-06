@@ -457,5 +457,24 @@
       "MusicXML",
       "PDF"
     ]
+  },
+  {
+    "day": 24,
+    "date": "2026-12-06",
+    "name": "Boxophone Battles",
+    "slug": "boxophone-battles",
+    "category": "Game",
+    "kind": "font",
+    "image": "assets/tools/024_boxophone-battles.png",
+    "desc": "Play a musical rhythm game.",
+    "tags": [
+      "Music",
+      "Piano",
+      "Rhythm Game",
+      "Musical Instrument",
+      "MIDI",
+      "Public Domain",
+      "Gaming"
+    ]
   }
 ]
