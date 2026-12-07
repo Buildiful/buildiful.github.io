@@ -476,5 +476,25 @@
       "Public Domain",
       "Gaming"
     ]
+  },
+  {
+    "day": 25,
+    "date": "2026-12-07",
+    "name": "Chord Builder",
+    "slug": "chord-builder",
+    "category": "Create",
+    "kind": "music",
+    "image": "assets/tools/025_chord-builder.png",
+    "desc": "Build chord accompaniments for melodies.",
+    "tags": [
+      "Music",
+      "Chords",
+      "Harmony",
+      "Accompaniment",
+      "Composition",
+      "MIDI",
+      "Music Theory",
+      "Builditty"
+    ]
   }
 ]
