@@ -496,5 +496,23 @@
       "Music Theory",
       "Builditty"
     ]
+  },
+  {
+    "day": 26,
+    "date": "2026-12-08",
+    "name": "Collage Builder",
+    "slug": "collage-builder",
+    "category": "Create",
+    "kind": "book",
+    "image": "assets/tools/026_collage-builder.png",
+    "desc": "Combine multiple images into one.",
+    "tags": [
+      "Collage",
+      "Image",
+      "Photo",
+      "Layout",
+      "Design",
+      "Lossless"
+    ]
   }
 ]
