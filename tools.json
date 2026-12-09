@@ -514,5 +514,25 @@
       "Design",
       "Lossless"
     ]
+  },
+  {
+    "day": 27,
+    "date": "2026-12-09",
+    "name": "Celestial Time Machine",
+    "slug": "celestial-time-machine",
+    "category": "Explore",
+    "kind": "card",
+    "image": "assets/tools/027_celestial-time-machine.png",
+    "desc": "Explore the skies of the past, present and future.",
+    "tags": [
+      "Astronomy",
+      "Night Sky",
+      "Space",
+      "Stars",
+      "Planets",
+      "Time Travel",
+      "Celestial Events",
+      "Science"
+    ]
   }
 ]
