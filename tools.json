@@ -534,5 +534,28 @@
       "Celestial Events",
       "Science"
     ]
+  },
+  {
+    "day": 28,
+    "date": "2026-12-10",
+    "name": "ASCII Art Builder",
+    "slug": "ascii-art-builder",
+    "category": "Create",
+    "kind": "gif",
+    "image": "assets/tools/028_ascii-art-builder.png",
+    "desc": "Turn images and text into ASCII art.",
+    "tags": [
+      "ASCII",
+      "ASCII art",
+      "text art",
+      "image converter",
+      "typewriter",
+      "typography",
+      "Unicode",
+      "pixel art",
+      "character art",
+      "retro art",
+      "creative tool"
+    ]
   }
 ]
