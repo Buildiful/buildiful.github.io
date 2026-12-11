@@ -557,5 +557,26 @@
       "retro art",
       "creative tool"
     ]
+  },
+  {
+    "day": 29,
+    "date": "2026-12-11",
+    "name": "Character Sorter",
+    "slug": "character-sorter",
+    "category": "Create",
+    "kind": "font",
+    "image": "assets/tools/029_character-sorter.png",
+    "desc": "Sort your text automatically and turn the result into art.",
+    "tags": [
+      "Typography",
+      "Character sorting",
+      "Text art",
+      "Alphabet",
+      "Poetry",
+      "Poster",
+      "Design",
+      "Unicode",
+      "PDF"
+    ]
   }
 ]
