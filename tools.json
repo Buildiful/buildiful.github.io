@@ -578,5 +578,26 @@
       "Unicode",
       "PDF"
     ]
+  },
+  {
+    "day": 30,
+    "date": "2026-12-12",
+    "name": "Norstu",
+    "slug": "norstu",
+    "category": "Game",
+    "kind": "music",
+    "image": "assets/tools/030_norstu.png",
+    "desc": "Solve words by unsorting their sorted letters.",
+    "tags": [
+      "word game",
+      "anagram",
+      "word puzzle",
+      "vocabulary",
+      "letters",
+      "logic",
+      "brain training",
+      "sort",
+      "unsort"
+    ]
   }
 ]
