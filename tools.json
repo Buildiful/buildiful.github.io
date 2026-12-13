@@ -599,5 +599,27 @@
       "sort",
       "unsort"
     ]
+  },
+  {
+    "day": 31,
+    "date": "2026-12-13",
+    "name": "Escape Site",
+    "slug": "escape-site",
+    "category": "Game",
+    "kind": "book",
+    "image": "assets/tools/031_escape-site.png",
+    "desc": "Solve puzzles and follow the clues from page to page to find your way out.",
+    "tags": [
+      "escape game",
+      "escape room",
+      "puzzle game",
+      "arithmetic",
+      "math",
+      "logic",
+      "adventure",
+      "interactive fiction",
+      "brain teaser",
+      "brain building"
+    ]
   }
 ]
