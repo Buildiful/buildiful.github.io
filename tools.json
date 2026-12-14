@@ -621,5 +621,31 @@
       "brain teaser",
       "brain building"
     ]
+  },
+  {
+    "day": 32,
+    "date": "2026-12-14",
+    "name": "Book Cover Builder",
+    "slug": "book-cover-builder",
+    "category": "Publish",
+    "kind": "card",
+    "image": "assets/tools/032_book-cover-builder.png",
+    "desc": "Design full-wrap book covers with automatically calculated spine widths.",
+    "tags": [
+      "book cover",
+      "cover design",
+      "paperback",
+      "publishing",
+      "self-publishing",
+      "spine width",
+      "book design",
+      "KDP",
+      "print",
+      "PDF",
+      "bleed",
+      "trim size",
+      "graphic design",
+      "ISBN"
+    ]
   }
 ]
