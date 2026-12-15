@@ -647,5 +647,32 @@
       "graphic design",
       "ISBN"
     ]
+  },
+  {
+    "day": 33,
+    "date": "2026-12-15",
+    "name": "Physics Engine",
+    "slug": "physics-engine",
+    "category": "Learn",
+    "kind": "gif",
+    "image": "assets/tools/033_physics-engine.png",
+    "desc": "Explore the laws of physics through interactive simulations with adjustable variables.",
+    "tags": [
+      "physics",
+      "STEM",
+      "science",
+      "education",
+      "learning",
+      "simulation",
+      "Newton's laws",
+      "motion",
+      "force",
+      "acceleration",
+      "inertia",
+      "gravity",
+      "friction",
+      "projectile motion",
+      "mechanics"
+    ]
   }
 ]
