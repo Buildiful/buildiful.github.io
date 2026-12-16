@@ -674,5 +674,32 @@
       "projectile motion",
       "mechanics"
     ]
+  },
+  {
+    "day": 34,
+    "date": "2026-12-16",
+    "name": "Chemistry Engine",
+    "slug": "chemistry-engine",
+    "category": "Learn",
+    "kind": "font",
+    "image": "assets/tools/034_chemistry-engine.png",
+    "desc": "Explore chemistry through interactive experiments with adjustable variables.",
+    "tags": [
+      "chemistry",
+      "STEM",
+      "science",
+      "education",
+      "learning",
+      "simulation",
+      "virtual laboratory",
+      "molecular interactions",
+      "diffusion",
+      "chemical reactions",
+      "reaction kinetics",
+      "activation energy",
+      "gas laws",
+      "Boyle's law",
+      "Charles's law"
+    ]
   }
 ]
