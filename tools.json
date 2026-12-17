@@ -701,5 +701,25 @@
       "Boyle's law",
       "Charles's law"
     ]
+  },
+  {
+    "day": 35,
+    "date": "2026-12-17",
+    "name": "Biology Engine",
+    "slug": "biology-engine",
+    "category": "Learn",
+    "kind": "music",
+    "image": "assets/tools/035_biology-engine.png",
+    "desc": "Explore biology through interactive simulations.",
+    "tags": [
+      "Biology",
+      "Science",
+      "STEM",
+      "Education",
+      "Simulation",
+      "Genetics",
+      "Population Dynamics",
+      "Ecosystems"
+    ]
   }
 ]
