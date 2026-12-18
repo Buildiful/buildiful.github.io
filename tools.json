@@ -721,5 +721,27 @@
       "Population Dynamics",
       "Ecosystems"
     ]
+  },
+  {
+    "day": 36,
+    "date": "2026-12-18",
+    "name": "Spreadsheet Manager",
+    "slug": "spreadsheet-manager",
+    "category": "Learn",
+    "kind": "book",
+    "image": "assets/tools/036_spreadsheet-manager.png",
+    "desc": "Filter, organize and export spreadsheets while keeping your data on your device.",
+    "tags": [
+      "Spreadsheet",
+      "Data Management",
+      "Excel",
+      "CSV",
+      "TSV",
+      "Data Filtering",
+      "Data Cleaning",
+      "Data Export",
+      "Privacy",
+      "Local Processing"
+    ]
   }
 ]
