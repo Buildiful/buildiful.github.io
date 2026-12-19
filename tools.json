@@ -743,5 +743,25 @@
       "Privacy",
       "Local Processing"
     ]
+  },
+  {
+    "day": 37,
+    "date": "2026-12-19",
+    "name": "Log Eat Log",
+    "slug": "log-eat-log",
+    "category": "Game",
+    "kind": "card",
+    "image": "assets/tools/037_log-eat-log.png",
+    "desc": "Eat smaller logs. Dodge bigger ones. Grow as big as you can.",
+    "tags": [
+      "Game",
+      "Arcade",
+      "Numbers",
+      "Math",
+      "Reflexes",
+      "Endless",
+      "Pun",
+      "Comparison"
+    ]
   }
 ]
