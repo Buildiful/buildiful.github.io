@@ -763,5 +763,24 @@
       "Pun",
       "Comparison"
     ]
+  },
+  {
+    "day": 38,
+    "date": "2026-12-20",
+    "name": "Bot Eat Bot",
+    "slug": "bot-eat-bot",
+    "category": "Game",
+    "kind": "gif",
+    "image": "assets/tools/038_bot-eat-bot.png",
+    "desc": "Play a game where you eat the chips and avoid the bull.",
+    "tags": [
+      "Game",
+      "Arcade",
+      "Reflexes",
+      "Endless",
+      "Pun",
+      "Robots",
+      "Beebbots"
+    ]
   }
 ]
