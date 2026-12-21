@@ -782,5 +782,23 @@
       "Robots",
       "Beebbots"
     ]
+  },
+  {
+    "day": 39,
+    "date": "2026-12-21",
+    "name": "Paper Trader",
+    "slug": "paper-trader",
+    "category": "Explore",
+    "kind": "font",
+    "image": "assets/tools/039_paper-trader.png",
+    "desc": "Observe and compare autonomous trading strategies in a simulated experiment.",
+    "tags": [
+      "Paper trading",
+      "algorithmic trading",
+      "trading strategies",
+      "simulation",
+      "finance",
+      "data visualization"
+    ]
   }
 ]
