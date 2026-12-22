@@ -800,5 +800,30 @@
       "finance",
       "data visualization"
     ]
+  },
+  {
+    "day": 40,
+    "date": "2026-12-22",
+    "name": "Addtomic",
+    "slug": "addtomic",
+    "category": "Game",
+    "kind": "music",
+    "image": "assets/tools/040_addtomic.png",
+    "desc": "Play a strategic card game by combining chemical elements into groups or words.",
+    "tags": [
+      "Card Game",
+      "Chemistry",
+      "Periodic Table",
+      "Strategy",
+      "Math",
+      "Word Game",
+      "Multiplayer",
+      "elements",
+      "matters",
+      "sum",
+      "addition",
+      "Addtomic",
+      "Addbacus"
+    ]
   }
 ]
