@@ -825,5 +825,25 @@
       "Addtomic",
       "Addbacus"
     ]
+  },
+  {
+    "day": 41,
+    "date": "2026-12-23",
+    "name": "Addbacus",
+    "slug": "addbacus",
+    "category": "Learn",
+    "kind": "book",
+    "image": "assets/tools/041_addbacus.png",
+    "desc": "Practice arithmetic by moving beads.",
+    "tags": [
+      "Addtomic",
+      "Abacus",
+      "Arithmetic",
+      "Math",
+      "STEM",
+      "Education",
+      "Counting",
+      "Place Value"
+    ]
   }
 ]
