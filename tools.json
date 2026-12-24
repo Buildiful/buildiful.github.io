@@ -845,5 +845,30 @@
       "Counting",
       "Place Value"
     ]
+  },
+  {
+    "day": 42,
+    "date": "2026-12-24",
+    "name": "Santacart",
+    "slug": "santacart",
+    "category": "Game",
+    "kind": "card",
+    "image": "assets/tools/042_santacart.png",
+    "desc": "Deliver as many presents as possible as Santa before time runs out.",
+    "tags": [
+      "Santa",
+      "Christmas",
+      "Geography",
+      "Time Management",
+      "Route Planning",
+      "Maps",
+      "Sleigh",
+      "Gifts",
+      "Presents",
+      "World",
+      "Earth",
+      "Fly",
+      "Kindness"
+    ]
   }
 ]
