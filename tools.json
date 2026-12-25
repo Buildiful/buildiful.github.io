@@ -870,5 +870,21 @@
       "Fly",
       "Kindness"
     ]
+  },
+  {
+    "day": 43,
+    "date": "2026-12-25",
+    "name": "No-Coal Goal",
+    "slug": "no-coal-goal",
+    "category": "Game",
+    "kind": "gif",
+    "image": "assets/tools/043_no-coal-goal.png",
+    "desc": "Sort presents and coal in a fast-paced arcade game.",
+    "tags": [
+      "Christmas",
+      "Arcade",
+      "Sorting",
+      "Reaction Time"
+    ]
   }
 ]
