@@ -886,5 +886,25 @@
       "Sorting",
       "Reaction Time"
     ]
+  },
+  {
+    "day": 44,
+    "date": "2026-12-26",
+    "name": "Timeline Engine",
+    "slug": "timeline-engine",
+    "category": "Publish",
+    "kind": "font",
+    "image": "assets/tools/044_timeline-engine.png",
+    "desc": "Create and publish interactive timelines.",
+    "tags": [
+      "Timeline",
+      "History",
+      "Chronology",
+      "Catalog",
+      "Publishing",
+      "HTML",
+      "CSV",
+      "JSON"
+    ]
   }
 ]
