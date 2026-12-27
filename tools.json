@@ -906,5 +906,24 @@
       "CSV",
       "JSON"
     ]
+  },
+  {
+    "day": 45,
+    "date": "2026-12-27",
+    "name": "Timeline of Games",
+    "slug": "timeline-of-games",
+    "category": "Explore",
+    "kind": "music",
+    "image": "assets/tools/045_timeline-of-games.png",
+    "desc": "Explore the evolution of video game consoles and platforms through an interactive timeline.",
+    "tags": [
+      "Gaming",
+      "History",
+      "Video Games",
+      "Consoles",
+      "Timeline",
+      "Puzzle Games",
+      "Buildiful"
+    ]
   }
 ]
