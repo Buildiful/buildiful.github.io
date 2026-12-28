@@ -925,5 +925,28 @@
       "Puzzle Games",
       "Buildiful"
     ]
+  },
+  {
+    "day": 46,
+    "date": "2026-12-28",
+    "name": "Image Optimizer",
+    "slug": "image-optimizer",
+    "category": "Utility",
+    "kind": "book",
+    "image": "assets/tools/046_image-optimizer.png",
+    "desc": "Resize, compress and convert images in batches.",
+    "tags": [
+      "Image",
+      "Photo",
+      "Optimization",
+      "Compression",
+      "Resize",
+      "Conversion",
+      "WebP",
+      "JPEG",
+      "PNG",
+      "Batch Processing",
+      "Productivity"
+    ]
   }
 ]
