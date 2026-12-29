@@ -948,5 +948,25 @@
       "Batch Processing",
       "Productivity"
     ]
+  },
+  {
+    "day": 47,
+    "date": "2026-12-29",
+    "name": "Time Zone Scheduler",
+    "slug": "time-zone-scheduler",
+    "category": "Utility",
+    "kind": "card",
+    "image": "assets/tools/047_time-zone-scheduler.png",
+    "desc": "Find a time that works across time zones.",
+    "tags": [
+      "Time Zone",
+      "Scheduling",
+      "Calendar",
+      "Planning",
+      "Time",
+      "Productivity",
+      "International",
+      "Global"
+    ]
   }
 ]
