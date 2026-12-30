@@ -968,5 +968,24 @@
       "International",
       "Global"
     ]
+  },
+  {
+    "day": 48,
+    "date": "2026-12-30",
+    "name": "Wallpaper Builder",
+    "slug": "wallpaper-builder",
+    "category": "Create",
+    "kind": "gif",
+    "image": "assets/tools/048_wallpaper-builder.png",
+    "desc": "Create custom wallpapers for your phone or computer with personalized text and images.",
+    "tags": [
+      "Wallpaper",
+      "Personalization",
+      "Text",
+      "Image",
+      "Design",
+      "Productivity",
+      "New Year"
+    ]
   }
 ]
