@@ -461,11 +461,11 @@
   {
     "day": 24,
     "date": "2026-12-06",
-    "name": "Boxophone Battles",
-    "slug": "boxophone-battles",
+    "name": "Boxophone Bops",
+    "slug": "boxophone-bops",
     "category": "Game",
     "kind": "font",
-    "image": "assets/tools/024_boxophone-battles.png",
+    "image": "assets/tools/024_boxophone-bops.png",
     "desc": "Play a musical rhythm game.",
     "tags": [
       "Music",
