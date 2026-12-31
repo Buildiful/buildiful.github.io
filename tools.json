@@ -987,5 +987,24 @@
       "Productivity",
       "New Year"
     ]
+  },
+  {
+    "day": 49,
+    "date": "2026-12-31",
+    "name": "Slideshow Builder",
+    "slug": "slideshow-builder",
+    "category": "Create",
+    "kind": "font",
+    "image": "assets/tools/049_slideshow-builder.png",
+    "desc": "Turn your photos and video clips into customizable, social-ready videos.",
+    "tags": [
+      "slideshow",
+      "video",
+      "reels",
+      "photos",
+      "social media",
+      "video editor",
+      "creativity"
+    ]
   }
 ]
