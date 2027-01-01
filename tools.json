@@ -1006,5 +1006,22 @@
       "video editor",
       "creativity"
     ]
+  },
+  {
+    "day": 50,
+    "date": "2027-01-01",
+    "name": "MIDI Player",
+    "slug": "midi-player",
+    "category": "Enjoy",
+    "kind": "music",
+    "image": "assets/tools/050_midi-player.png",
+    "desc": "Play MIDI files directly in your browser.",
+    "tags": [
+      "MIDI",
+      "Music",
+      "Audio",
+      "Playback",
+      "Synthesizer"
+    ]
   }
 ]
